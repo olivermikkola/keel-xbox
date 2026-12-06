@@ -108,11 +108,12 @@ One engine, focused surfaces. The canonical positioning is the
 | --- | --- |
 | [Keel Code](https://github.com/olivermikkola/keel-code) | CLI + TUI coding agent (`keel`) for small local models |
 | [Keel Desktop](https://github.com/olivermikkola/keel-desktop) | Everyday local-AI app: Chat, Work, Images, Code. Can share its model with this app over your home network |
-| [Keel Mobile](https://moesystems.com/keel-mobile/) | Standalone on-device iPhone agent |
+| [Keel Mobile](https://moesystems.com/keel/mobile/) | Standalone on-device iPhone agent |
 | [Keel Mobile for Android](https://github.com/olivermikkola/keel-mobile-android) | On-device Android agent, source-build pre-alpha |
+| [Keel Web](https://moesystems.com/keel/web/) | Browser-local WebGPU AI agent — runs in your browser with no install |
 | **Keel Console** (this repo) | Living-room app for Xbox / TV |
 | [Keel Arena](https://github.com/olivermikkola/keel-arena) | Public benchmarks and scorecards, the proof layer |
 
-## Reuse
+## License
 
-The repository currently has no project-wide license. Check the applicable terms before reusing source or release assets.
+MIT — see [LICENSE](LICENSE).
