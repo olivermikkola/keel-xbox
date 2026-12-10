@@ -69,3 +69,6 @@ next-env.d.ts
 
 # copied from @wllama/wllama on postinstall
 /public/wllama/
+
+# Keel local agent workspace
+.keel/
