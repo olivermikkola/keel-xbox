@@ -4,15 +4,13 @@
 Xbox Series X|S. The model runs on the console itself with llama.cpp, or on a
 PC in your home. No cloud, no account.
 
-> **Beta.** GitHub Actions builds and packages beta downloads from `main` after checks pass. It installs through Xbox Developer Mode today; a
-> Microsoft Store listing is the goal.
-
-The release ZIP is intended for Xbox Developer Mode. See the release notes and
-the bundled setup guide for the build and its verification details.
+> **Beta, and parked.** The app works through Xbox Developer Mode, but it is not
+> being developed right now and is not in the Microsoft Store. The current Keel
+> apps are [here](https://moesystems.com/keel/).
 
 ![Keel Console home screen with large TV-style navigation and controller hints](docs/console-preview.webp)
 
-*Browser capture of the bundled UI from the v0.1.19 Xbox release. The image shows the layout and controls. See release notes for runtime verification.*
+*The interface, captured in a browser from v0.1.19. What was tested on a console is in each version's release notes.*
 
 ## Install on Xbox
 
@@ -101,18 +99,15 @@ and [`docs/XBOX.md`](docs/XBOX.md) (hardware limits and the Store plan).
 
 ## The Keel family
 
-One engine, focused surfaces. The canonical positioning is the
-[Keel product vision](https://github.com/olivermikkola/keel-code/blob/main/docs/VISION.md).
-
 | Product | What it is |
 | --- | --- |
-| [Keel Code](https://github.com/olivermikkola/keel-code) | CLI + TUI coding agent (`keel`) for small local models |
-| [Keel Desktop](https://github.com/olivermikkola/keel-desktop) | Everyday local-AI app: Chat, Work, Images, Code. Can share its model with this app over your home network |
-| [Keel Mobile](https://moesystems.com/keel/mobile/) | Standalone on-device iPhone agent |
-| [Keel Mobile for Android](https://github.com/olivermikkola/keel-mobile-android) | On-device Android agent, source-build pre-alpha |
-| [Keel Web](https://moesystems.com/keel/web/) | Browser-local WebGPU AI agent — runs in your browser with no install |
-| **Keel Console** (this repo) | Living-room app for Xbox / TV |
-| [Keel Arena](https://github.com/olivermikkola/keel-arena) | Public benchmarks and scorecards, the proof layer |
+| [Keel Desktop](https://github.com/olivermikkola/keel-desktop) | The everyday app for Mac, Windows and Linux |
+| [Keel for iPhone and iPad](https://moesystems.com/keel/mobile/) | Runs the model on the phone. On the App Store |
+| [Keel Web](https://moesystems.com/keel/web/) | Runs in your browser, nothing to install |
+| [Keel Code](https://github.com/olivermikkola/keel-code) | Coding agent for the terminal |
+| [Keel for Android](https://github.com/olivermikkola/keel-mobile-android) | Pre-alpha, build it from source |
+| [Keel Arena](https://github.com/olivermikkola/keel-arena) | Benchmarks for local models and agents |
+| **Keel Console** (this repo) | Living-room app for Xbox. Parked |
 
 ## License
 
